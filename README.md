@@ -135,7 +135,14 @@ docs/
   design-system.md     Reglas y referencias del sistema de diseño
 ```
 
-La fuente de verdad para colores y tokens está en `src/app/globals.css`. Antes de diseñar o modificar una pantalla, consulta también `docs/design-system.md`.
+La fuente de verdad para colores y tokens está en `src/app/globals.css`. Antes de diseñar o modificar una pantalla, consulta también `docs/design-system.md`. Las instrucciones de `AGENTS.md` aplican a agentes y desarrolladores y describen el flujo obligatorio para mantener todas las interfaces alineadas.
+
+### Flujo para cambios de interfaz
+
+1. Lee `AGENTS.md` y `docs/design-system.md`; revisa `src/app/globals.css`, `components.json` y componentes cercanos en `src/components/ui`.
+2. Reutiliza componentes, variantes y tokens semánticos existentes antes de agregar estilos o patrones nuevos.
+3. Comprueba los breakpoints principales, contraste, foco por teclado y estados de interacción relevantes.
+4. Si agregas una regla, token o variante compartida, actualiza `docs/design-system.md` en el mismo cambio.
 
 ## Pruebas
 
